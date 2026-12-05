@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: 248003840fbaede4da241d2e247cde7d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -809870596132441491
+    second: Neon Blue Coin Currency Bar_0
+  - first:
+      213: 7142311677144434342
+    second: Neon Blue Coin Currency Bar_1
+  - first:
+      213: -906167283414058087
+    second: Neon Blue Coin Currency Bar_2
+  - first:
+      213: -7655773535945640635
+    second: Neon Blue Coin Currency Bar_3
+  - first:
+      213: -2226474750194859644
+    second: Neon Blue Coin Currency Bar_4
+  - first:
+      213: 6163469732735114681
+    second: Neon Blue Coin Currency Bar_5
+  - first:
+      213: -1120435084357164961
+    second: Neon Blue Coin Currency Bar_6
+  - first:
+      213: 3399977174623578322
+    second: Neon Blue Coin Currency Bar_7
+  - first:
+      213: 1171074290727096512
+    second: Neon Blue Coin Currency Bar_8
+  - first:
+      213: -3532405269586113278
+    second: Neon Blue Coin Currency Bar_9
+  - first:
+      213: -2209520826683074851
+    second: Neon Blue Coin Currency Bar_10
+  - first:
+      213: 6266070129843158958
+    second: Neon Blue Coin Currency Bar_11
+  - first:
+      213: -5826953847300972104
+    second: Neon Blue Coin Currency Bar_12
+  - first:
+      213: 8875890280705280221
+    second: Neon Blue Coin Currency Bar_13
+  - first:
+      213: -1362212246906654408
+    second: Neon Blue Coin Currency Bar_14
+  - first:
+      213: -8156717532938450340
+    second: Neon Blue Coin Currency Bar_15
+  - first:
+      213: -1937034509010117529
+    second: Neon Blue Coin Currency Bar_16
+  - first:
+      213: 7430514184723191784
+    second: Neon Blue Coin Currency Bar_17
+  - first:
+      213: -4751134830609560054
+    second: Neon Blue Coin Currency Bar_18
+  - first:
+      213: -6438369621556280739
+    second: Neon Blue Coin Currency Bar_19
+  - first:
+      213: -4814159115237270122
+    second: Neon Blue Coin Currency Bar_20
+  - first:
+      213: 1853699767605711764
+    second: Neon Blue Coin Currency Bar_21
+  - first:
+      213: -2708160803184739726
+    second: Neon Blue Coin Currency Bar_22
+  - first:
+      213: -1674354812331183836
+    second: Neon Blue Coin Currency Bar_23
+  - first:
+      213: -1036214786966982670
+    second: Neon Blue Coin Currency Bar_24
+  - first:
+      213: -66135155418203687
+    second: Neon Blue Coin Currency Bar_25
+  - first:
+      213: -8281049451442811031
+    second: Neon Blue Coin Currency Bar_26
+  - first:
+      213: -81008547041264166
+    second: Neon Blue Coin Currency Bar_27
+  - first:
+      213: 1886473774726253374
+    second: Neon Blue Coin Currency Bar_28
+  - first:
+      213: -269260359134734880
+    second: Neon Blue Coin Currency Bar_29
+  - first:
+      213: -1561900873791816499
+    second: Neon Blue Coin Currency Bar_30
+  - first:
+      213: 5546936546604720654
+    second: Neon Blue Coin Currency Bar_31
+  - first:
+      213: -2445181034064132806
+    second: Neon Blue Coin Currency Bar_32
+  - first:
+      213: -4551978679625987938
+    second: Neon Blue Coin Currency Bar_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 27
+        width: 2071
+        height: 673
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62fd73dbf2c2c4f0800000000000000
+      internalID: -809870596132441491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_1
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 683
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a68157f0a69e1360800000000000000
+      internalID: 7142311677144434342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_2
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 679
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b360528a5ac63f0800000000000000
+      internalID: -906167283414058087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_3
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 673
+        width: 64
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545bf15f78a31c590800000000000000
+      internalID: -7655773535945640635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_4
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 682
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4814245d209f911e0800000000000000
+      internalID: -2226474750194859644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_5
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 677
+        width: 49
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd5c83011b098550800000000000000
+      internalID: 6163469732735114681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_6
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 683
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50a1032a3a6370f0800000000000000
+      internalID: -1120435084357164961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_7
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 675
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8efd9f9352f2f20800000000000000
+      internalID: 3399977174623578322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_8
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 683
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c09160ecdd704010800000000000000
+      internalID: 1171074290727096512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_9
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 675
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d0a9f6f106afec0800000000000000
+      internalID: -3532405269586113278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_10
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 675
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd65ab1c3843651e0800000000000000
+      internalID: -2209520826683074851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_11
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 679
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafbcf2859d85f650800000000000000
+      internalID: 6266070129843158958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_12
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 671
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1a7013950822fa0800000000000000
+      internalID: -5826953847300972104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_13
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 667
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8c7ce0f2f7d2b70800000000000000
+      internalID: 8875890280705280221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_14
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 667
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8313172cd23781de0800000000000000
+      internalID: -1362212246906654408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_15
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 658
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ac004be948dce80800000000000000
+      internalID: -8156717532938450340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_16
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 661
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c57cc70654e15e0800000000000000
+      internalID: -1937034509010117529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_17
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 615
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e75dee484d7e1760800000000000000
+      internalID: 7430514184723191784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_18
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 642
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e088d4b04901eb0800000000000000
+      internalID: -4751134830609560054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_19
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 642
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52c87ee0f056a6a0800000000000000
+      internalID: -6438369621556280739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_20
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 628
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69dd21c8acba03db0800000000000000
+      internalID: -4814159115237270122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_21
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 619
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493dc580e1aa9b910800000000000000
+      internalID: 1853699767605711764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_22
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 631
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a7983191eaa6ad0800000000000000
+      internalID: -2708160803184739726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_23
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 626
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421b8075b2f73c8e0800000000000000
+      internalID: -1674354812331183836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_24
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 626
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff63df2420ae91f0800000000000000
+      internalID: -1036214786966982670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_25
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 630
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9f1223d6a051ff0800000000000000
+      internalID: -66135155418203687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_26
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 627
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fce47166dc31d80800000000000000
+      internalID: -8281049451442811031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_27
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 621
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addb5d9d72330eef0800000000000000
+      internalID: -81008547041264166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_28
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 632
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b06a437e91e2a10800000000000000
+      internalID: 1886473774726253374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_29
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 611
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e51ea54125634cf0800000000000000
+      internalID: -269260359134734880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_30
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 616
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc344b3e63035ae0800000000000000
+      internalID: -1561900873791816499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_31
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 622
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02a104766daafc40800000000000000
+      internalID: 5546936546604720654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_32
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 65
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35c51dfdc8f01ed0800000000000000
+      internalID: -2445181034064132806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Coin Currency Bar_33
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 17
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98cdbf128f14d0c0800000000000000
+      internalID: -4551978679625987938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon Blue Coin Currency Bar_0: -809870596132441491
+      Neon Blue Coin Currency Bar_1: 7142311677144434342
+      Neon Blue Coin Currency Bar_10: -2209520826683074851
+      Neon Blue Coin Currency Bar_11: 6266070129843158958
+      Neon Blue Coin Currency Bar_12: -5826953847300972104
+      Neon Blue Coin Currency Bar_13: 8875890280705280221
+      Neon Blue Coin Currency Bar_14: -1362212246906654408
+      Neon Blue Coin Currency Bar_15: -8156717532938450340
+      Neon Blue Coin Currency Bar_16: -1937034509010117529
+      Neon Blue Coin Currency Bar_17: 7430514184723191784
+      Neon Blue Coin Currency Bar_18: -4751134830609560054
+      Neon Blue Coin Currency Bar_19: -6438369621556280739
+      Neon Blue Coin Currency Bar_2: -906167283414058087
+      Neon Blue Coin Currency Bar_20: -4814159115237270122
+      Neon Blue Coin Currency Bar_21: 1853699767605711764
+      Neon Blue Coin Currency Bar_22: -2708160803184739726
+      Neon Blue Coin Currency Bar_23: -1674354812331183836
+      Neon Blue Coin Currency Bar_24: -1036214786966982670
+      Neon Blue Coin Currency Bar_25: -66135155418203687
+      Neon Blue Coin Currency Bar_26: -8281049451442811031
+      Neon Blue Coin Currency Bar_27: -81008547041264166
+      Neon Blue Coin Currency Bar_28: 1886473774726253374
+      Neon Blue Coin Currency Bar_29: -269260359134734880
+      Neon Blue Coin Currency Bar_3: -7655773535945640635
+      Neon Blue Coin Currency Bar_30: -1561900873791816499
+      Neon Blue Coin Currency Bar_31: 5546936546604720654
+      Neon Blue Coin Currency Bar_32: -2445181034064132806
+      Neon Blue Coin Currency Bar_33: -4551978679625987938
+      Neon Blue Coin Currency Bar_4: -2226474750194859644
+      Neon Blue Coin Currency Bar_5: 6163469732735114681
+      Neon Blue Coin Currency Bar_6: -1120435084357164961
+      Neon Blue Coin Currency Bar_7: 3399977174623578322
+      Neon Blue Coin Currency Bar_8: 1171074290727096512
+      Neon Blue Coin Currency Bar_9: -3532405269586113278
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

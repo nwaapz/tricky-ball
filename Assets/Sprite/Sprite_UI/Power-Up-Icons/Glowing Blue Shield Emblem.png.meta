@@ -1,0 +1,1963 @@
+fileFormatVersion: 2
+guid: 5834681e0e6f7b44894ff148c91548f4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1236969358945183015
+    second: Glowing Blue Shield Emblem_0
+  - first:
+      213: 847765894166711226
+    second: Glowing Blue Shield Emblem_1
+  - first:
+      213: -2135599026656314208
+    second: Glowing Blue Shield Emblem_2
+  - first:
+      213: 6870664378566107262
+    second: Glowing Blue Shield Emblem_3
+  - first:
+      213: -5949417399972557215
+    second: Glowing Blue Shield Emblem_4
+  - first:
+      213: 7745418611720533383
+    second: Glowing Blue Shield Emblem_5
+  - first:
+      213: -3571247935837635197
+    second: Glowing Blue Shield Emblem_6
+  - first:
+      213: 2535163511488090232
+    second: Glowing Blue Shield Emblem_7
+  - first:
+      213: -8923570681901766852
+    second: Glowing Blue Shield Emblem_8
+  - first:
+      213: 4216983474701411710
+    second: Glowing Blue Shield Emblem_9
+  - first:
+      213: 5695875566982279549
+    second: Glowing Blue Shield Emblem_10
+  - first:
+      213: 2559564876776630535
+    second: Glowing Blue Shield Emblem_11
+  - first:
+      213: 6074402948473602311
+    second: Glowing Blue Shield Emblem_12
+  - first:
+      213: 2577385660221765502
+    second: Glowing Blue Shield Emblem_13
+  - first:
+      213: -7872193401648707799
+    second: Glowing Blue Shield Emblem_14
+  - first:
+      213: 2881367351421069346
+    second: Glowing Blue Shield Emblem_15
+  - first:
+      213: -9181260033655794234
+    second: Glowing Blue Shield Emblem_16
+  - first:
+      213: -9095785508970876863
+    second: Glowing Blue Shield Emblem_17
+  - first:
+      213: -5114990090615151351
+    second: Glowing Blue Shield Emblem_18
+  - first:
+      213: -9165773324481822878
+    second: Glowing Blue Shield Emblem_19
+  - first:
+      213: 2934745090501069508
+    second: Glowing Blue Shield Emblem_20
+  - first:
+      213: -4338820068316248977
+    second: Glowing Blue Shield Emblem_21
+  - first:
+      213: -2682480244652755560
+    second: Glowing Blue Shield Emblem_22
+  - first:
+      213: -4097734359478583156
+    second: Glowing Blue Shield Emblem_23
+  - first:
+      213: -5717350337389847217
+    second: Glowing Blue Shield Emblem_24
+  - first:
+      213: 2724101839548682505
+    second: Glowing Blue Shield Emblem_25
+  - first:
+      213: 594961883173933471
+    second: Glowing Blue Shield Emblem_26
+  - first:
+      213: 912089029331606874
+    second: Glowing Blue Shield Emblem_27
+  - first:
+      213: 3281633821967655202
+    second: Glowing Blue Shield Emblem_28
+  - first:
+      213: 1195198057133629583
+    second: Glowing Blue Shield Emblem_29
+  - first:
+      213: 197634915718080392
+    second: Glowing Blue Shield Emblem_30
+  - first:
+      213: 2786062303126840283
+    second: Glowing Blue Shield Emblem_31
+  - first:
+      213: 5403746032620112836
+    second: Glowing Blue Shield Emblem_32
+  - first:
+      213: 5010176660360039537
+    second: Glowing Blue Shield Emblem_33
+  - first:
+      213: -7134206030905060989
+    second: Glowing Blue Shield Emblem_34
+  - first:
+      213: 1813331942970022482
+    second: Glowing Blue Shield Emblem_35
+  - first:
+      213: -404666823567113637
+    second: Glowing Blue Shield Emblem_36
+  - first:
+      213: -2735817191046425946
+    second: Glowing Blue Shield Emblem_37
+  - first:
+      213: 1738047628666223139
+    second: Glowing Blue Shield Emblem_38
+  - first:
+      213: 7391301093118474342
+    second: Glowing Blue Shield Emblem_39
+  - first:
+      213: -1198593695543448820
+    second: Glowing Blue Shield Emblem_40
+  - first:
+      213: -3374906492064337881
+    second: Glowing Blue Shield Emblem_41
+  - first:
+      213: 8663983201199330387
+    second: Glowing Blue Shield Emblem_42
+  - first:
+      213: -6584603824508863987
+    second: Glowing Blue Shield Emblem_43
+  - first:
+      213: 4402966633777527000
+    second: Glowing Blue Shield Emblem_44
+  - first:
+      213: 3341618150956682973
+    second: Glowing Blue Shield Emblem_45
+  - first:
+      213: 6603495725644546515
+    second: Glowing Blue Shield Emblem_46
+  - first:
+      213: 696616081945539319
+    second: Glowing Blue Shield Emblem_47
+  - first:
+      213: -5018443045756144430
+    second: Glowing Blue Shield Emblem_48
+  - first:
+      213: -370025199352255631
+    second: Glowing Blue Shield Emblem_49
+  - first:
+      213: 5922584218601441516
+    second: Glowing Blue Shield Emblem_50
+  - first:
+      213: -7610423214843946092
+    second: Glowing Blue Shield Emblem_51
+  - first:
+      213: -6618512260545813008
+    second: Glowing Blue Shield Emblem_52
+  - first:
+      213: -6133782531119027844
+    second: Glowing Blue Shield Emblem_53
+  - first:
+      213: 8253096797050184559
+    second: Glowing Blue Shield Emblem_54
+  - first:
+      213: -2482582672568896817
+    second: Glowing Blue Shield Emblem_55
+  - first:
+      213: 783571793754767599
+    second: Glowing Blue Shield Emblem_56
+  - first:
+      213: -6493730675219222782
+    second: Glowing Blue Shield Emblem_57
+  - first:
+      213: 4353731639158186169
+    second: Glowing Blue Shield Emblem_58
+  - first:
+      213: -1096091596291289843
+    second: Glowing Blue Shield Emblem_59
+  - first:
+      213: -4796567530343964063
+    second: Glowing Blue Shield Emblem_60
+  - first:
+      213: -8751996622162023984
+    second: Glowing Blue Shield Emblem_61
+  - first:
+      213: 5488603448934406780
+    second: Glowing Blue Shield Emblem_62
+  - first:
+      213: 177710141150423405
+    second: Glowing Blue Shield Emblem_63
+  - first:
+      213: -1314284449111065704
+    second: Glowing Blue Shield Emblem_64
+  - first:
+      213: 849884215916186603
+    second: Glowing Blue Shield Emblem_65
+  - first:
+      213: 419134380975124695
+    second: Glowing Blue Shield Emblem_66
+  - first:
+      213: -1601074627443428717
+    second: Glowing Blue Shield Emblem_67
+  - first:
+      213: -8098281074184824206
+    second: Glowing Blue Shield Emblem_68
+  - first:
+      213: 2397461152289307691
+    second: Glowing Blue Shield Emblem_69
+  - first:
+      213: -4460855714669584626
+    second: Glowing Blue Shield Emblem_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_0
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1172
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da970afbe665dee0800000000000000
+      internalID: -1236969358945183015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_1
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1091
+        width: 165
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb8f7ec69ed3cb00800000000000000
+      internalID: 847765894166711226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_2
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 1211
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acfa790004dc52e0800000000000000
+      internalID: -2135599026656314208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_3
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 994
+        width: 414
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70ec5799d0895f50800000000000000
+      internalID: 6870664378566107262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_4
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1205
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e8b16656c6f6da0800000000000000
+      internalID: -5949417399972557215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_5
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1198
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7853d4cb0314d7b60800000000000000
+      internalID: 7745418611720533383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_6
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1075
+        width: 228
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dfc837ce0607ec0800000000000000
+      internalID: -3571247935837635197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1008
+        width: 96
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87097c528c5be2320800000000000000
+      internalID: 2535163511488090232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_8
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1170
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37a7217ebb192480800000000000000
+      internalID: -8923570681901766852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_9
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1184
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e752541b02cb58a30800000000000000
+      internalID: 4216983474701411710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_10
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1164
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d713ece66a0db0f40800000000000000
+      internalID: 5695875566982279549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_11
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1148
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70966dbb1b6658320800000000000000
+      internalID: 2559564876776630535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_12
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1154
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701ca5e4c4d9c4450800000000000000
+      internalID: 6074402948473602311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_13
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1140
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7734b63a96b4c320800000000000000
+      internalID: 2577385660221765502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_14
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1157
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9270e835fc950c290800000000000000
+      internalID: -7872193401648707799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_15
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 1146
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2286cd8075cacf720800000000000000
+      internalID: 2881367351421069346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_16
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1170
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5947fc4ac959080800000000000000
+      internalID: -9181260033655794234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_17
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1111
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14035a8654745c180800000000000000
+      internalID: -9095785508970876863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_18
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1112
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905ad3bec97e309b0800000000000000
+      internalID: -5114990090615151351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_19
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1148
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f728649b1acc080800000000000000
+      internalID: -9165773324481822878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_20
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1131
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca43a16c1f4ab820800000000000000
+      internalID: 2934745090501069508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_21
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1101
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f648cabc22a69c3c0800000000000000
+      internalID: -4338820068316248977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_22
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1106
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895387c0e6ae5cad0800000000000000
+      internalID: -2682480244652755560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_23
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1089
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80cd5f8f4ce127c0800000000000000
+      internalID: -4097734359478583156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_24
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d1b63f824e7a0b0800000000000000
+      internalID: -5717350337389847217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_25
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 1227
+        height: 1086
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901994ea034fdc520800000000000000
+      internalID: 2724101839548682505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_26
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 964
+        width: 237
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91da753eaab14800800000000000000
+      internalID: 594961883173933471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_27
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1063
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d57d4c32468ac00800000000000000
+      internalID: 912089029331606874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_28
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1057
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2212a410394ba8d20800000000000000
+      internalID: 3281633821967655202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_29
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 1085
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80efafec42369010800000000000000
+      internalID: 1195198057133629583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_30
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1041
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8872792a8e32eb200800000000000000
+      internalID: 197634915718080392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_31
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 925
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd36bfb47e41aa620800000000000000
+      internalID: 2786062303126840283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_32
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 908
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb8fbae266fdfa40800000000000000
+      internalID: 5403746032620112836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_33
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 911
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c86b6a029b78540800000000000000
+      internalID: 5010176660360039537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 846
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381547dd9653efc90800000000000000
+      internalID: -7134206030905060989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_35
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 887
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ad8907bcf3a2910800000000000000
+      internalID: 1813331942970022482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_36
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 838
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5285e00ba5526af0800000000000000
+      internalID: -404666823567113637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_37
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 850
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2554d72cc680ad0800000000000000
+      internalID: -2735817191046425946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_38
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 851
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a3c551c19ce1810800000000000000
+      internalID: 1738047628666223139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_39
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 827
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6687843fe2d239660800000000000000
+      internalID: 7391301093118474342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_40
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 832
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b2c13626dbd5fe0800000000000000
+      internalID: -1198593695543448820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_41
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 711
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720785e2d6ce921d0800000000000000
+      internalID: -3374906492064337881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_42
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 610
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354107751d6ac3870800000000000000
+      internalID: 8663983201199330387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_43
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 656
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a787555b9ce94a0800000000000000
+      internalID: -6584603824508863987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 571
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8f43453da7a1d30800000000000000
+      internalID: 4402966633777527000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 452
+        width: 55
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde45cee000df5e20800000000000000
+      internalID: 3341618150956682973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_46
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 468
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d18ada206454ab50800000000000000
+      internalID: 6603495725644546515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_47
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 391
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2303db2a0eaa900800000000000000
+      internalID: 696616081945539319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_48
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 387
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4fc2483a8ea5ab0800000000000000
+      internalID: -5018443045756144430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_49
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 371
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b6aaaaa086ddaf0800000000000000
+      internalID: -370025199352255631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_50
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 402
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8c216b7fe313250800000000000000
+      internalID: 5922584218601441516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_51
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 338
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b17d86868526690800000000000000
+      internalID: -7610423214843946092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_52
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 371
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f569985a225624a0800000000000000
+      internalID: -6618512260545813008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_53
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 377
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79672f394d60eaa0800000000000000
+      internalID: -6133782531119027844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_54
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 347
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6327156fc3e88270800000000000000
+      internalID: 8253096797050184559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_55
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 357
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2bdfb66381c8dd0800000000000000
+      internalID: -2482582672568896817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_56
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 308
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0c4c6156ecfda00800000000000000
+      internalID: 783571793754767599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_57
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 286
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f208c2b52a1e5a0800000000000000
+      internalID: -6493730675219222782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_58
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 243
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b02767dbdf8b6c30800000000000000
+      internalID: 4353731639158186169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_59
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 19
+        width: 359
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d44c12086e9c0f0800000000000000
+      internalID: -1096091596291289843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_60
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 179
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162eca49e3b2f6db0800000000000000
+      internalID: -4796567530343964063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_61
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 14
+        width: 177
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d92d943179aa8680800000000000000
+      internalID: -8751996622162023984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_62
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 124
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a18b6c1cf6b2c40800000000000000
+      internalID: 5488603448934406780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_63
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 100
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69614c8e6a577200800000000000000
+      internalID: 177710141150423405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_64
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 92
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b3ae4c149b2cde0800000000000000
+      internalID: -1314284449111065704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_65
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb45e501356bcb00800000000000000
+      internalID: 849884215916186603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_66
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 47
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0fc23bf7011d500800000000000000
+      internalID: 419134380975124695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_67
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 29
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392f754fb17d7c9e0800000000000000
+      internalID: -1601074627443428717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_68
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 20
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ad1f105402d9f80800000000000000
+      internalID: -8098281074184824206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_69
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 17
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cb009373e754120800000000000000
+      internalID: 2397461152289307691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Blue Shield Emblem_70
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 9
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f19d4bc5bd712c0800000000000000
+      internalID: -4460855714669584626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glowing Blue Shield Emblem_0: -1236969358945183015
+      Glowing Blue Shield Emblem_1: 847765894166711226
+      Glowing Blue Shield Emblem_10: 5695875566982279549
+      Glowing Blue Shield Emblem_11: 2559564876776630535
+      Glowing Blue Shield Emblem_12: 6074402948473602311
+      Glowing Blue Shield Emblem_13: 2577385660221765502
+      Glowing Blue Shield Emblem_14: -7872193401648707799
+      Glowing Blue Shield Emblem_15: 2881367351421069346
+      Glowing Blue Shield Emblem_16: -9181260033655794234
+      Glowing Blue Shield Emblem_17: -9095785508970876863
+      Glowing Blue Shield Emblem_18: -5114990090615151351
+      Glowing Blue Shield Emblem_19: -9165773324481822878
+      Glowing Blue Shield Emblem_2: -2135599026656314208
+      Glowing Blue Shield Emblem_20: 2934745090501069508
+      Glowing Blue Shield Emblem_21: -4338820068316248977
+      Glowing Blue Shield Emblem_22: -2682480244652755560
+      Glowing Blue Shield Emblem_23: -4097734359478583156
+      Glowing Blue Shield Emblem_24: -5717350337389847217
+      Glowing Blue Shield Emblem_25: 2724101839548682505
+      Glowing Blue Shield Emblem_26: 594961883173933471
+      Glowing Blue Shield Emblem_27: 912089029331606874
+      Glowing Blue Shield Emblem_28: 3281633821967655202
+      Glowing Blue Shield Emblem_29: 1195198057133629583
+      Glowing Blue Shield Emblem_3: 6870664378566107262
+      Glowing Blue Shield Emblem_30: 197634915718080392
+      Glowing Blue Shield Emblem_31: 2786062303126840283
+      Glowing Blue Shield Emblem_32: 5403746032620112836
+      Glowing Blue Shield Emblem_33: 5010176660360039537
+      Glowing Blue Shield Emblem_34: -7134206030905060989
+      Glowing Blue Shield Emblem_35: 1813331942970022482
+      Glowing Blue Shield Emblem_36: -404666823567113637
+      Glowing Blue Shield Emblem_37: -2735817191046425946
+      Glowing Blue Shield Emblem_38: 1738047628666223139
+      Glowing Blue Shield Emblem_39: 7391301093118474342
+      Glowing Blue Shield Emblem_4: -5949417399972557215
+      Glowing Blue Shield Emblem_40: -1198593695543448820
+      Glowing Blue Shield Emblem_41: -3374906492064337881
+      Glowing Blue Shield Emblem_42: 8663983201199330387
+      Glowing Blue Shield Emblem_43: -6584603824508863987
+      Glowing Blue Shield Emblem_44: 4402966633777527000
+      Glowing Blue Shield Emblem_45: 3341618150956682973
+      Glowing Blue Shield Emblem_46: 6603495725644546515
+      Glowing Blue Shield Emblem_47: 696616081945539319
+      Glowing Blue Shield Emblem_48: -5018443045756144430
+      Glowing Blue Shield Emblem_49: -370025199352255631
+      Glowing Blue Shield Emblem_5: 7745418611720533383
+      Glowing Blue Shield Emblem_50: 5922584218601441516
+      Glowing Blue Shield Emblem_51: -7610423214843946092
+      Glowing Blue Shield Emblem_52: -6618512260545813008
+      Glowing Blue Shield Emblem_53: -6133782531119027844
+      Glowing Blue Shield Emblem_54: 8253096797050184559
+      Glowing Blue Shield Emblem_55: -2482582672568896817
+      Glowing Blue Shield Emblem_56: 783571793754767599
+      Glowing Blue Shield Emblem_57: -6493730675219222782
+      Glowing Blue Shield Emblem_58: 4353731639158186169
+      Glowing Blue Shield Emblem_59: -1096091596291289843
+      Glowing Blue Shield Emblem_6: -3571247935837635197
+      Glowing Blue Shield Emblem_60: -4796567530343964063
+      Glowing Blue Shield Emblem_61: -8751996622162023984
+      Glowing Blue Shield Emblem_62: 5488603448934406780
+      Glowing Blue Shield Emblem_63: 177710141150423405
+      Glowing Blue Shield Emblem_64: -1314284449111065704
+      Glowing Blue Shield Emblem_65: 849884215916186603
+      Glowing Blue Shield Emblem_66: 419134380975124695
+      Glowing Blue Shield Emblem_67: -1601074627443428717
+      Glowing Blue Shield Emblem_68: -8098281074184824206
+      Glowing Blue Shield Emblem_69: 2397461152289307691
+      Glowing Blue Shield Emblem_7: 2535163511488090232
+      Glowing Blue Shield Emblem_70: -4460855714669584626
+      Glowing Blue Shield Emblem_8: -8923570681901766852
+      Glowing Blue Shield Emblem_9: 4216983474701411710
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

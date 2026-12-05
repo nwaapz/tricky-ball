@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: e2f64c46a6a10bb489f881a428dcb1e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5172946331867548915
+    second: Glossy Teal Title Banner_0
+  - first:
+      213: 3918680030813354114
+    second: Glossy Teal Title Banner_1
+  - first:
+      213: 6398335929952721673
+    second: Glossy Teal Title Banner_2
+  - first:
+      213: 7106694315330834943
+    second: Glossy Teal Title Banner_3
+  - first:
+      213: -1325314681643755456
+    second: Glossy Teal Title Banner_4
+  - first:
+      213: -3843146973906735707
+    second: Glossy Teal Title Banner_5
+  - first:
+      213: 3247155131429209600
+    second: Glossy Teal Title Banner_6
+  - first:
+      213: 6902706573369390655
+    second: Glossy Teal Title Banner_7
+  - first:
+      213: 1276939492571905365
+    second: Glossy Teal Title Banner_8
+  - first:
+      213: -4725196600672251769
+    second: Glossy Teal Title Banner_9
+  - first:
+      213: 8868725437894354561
+    second: Glossy Teal Title Banner_10
+  - first:
+      213: 1443971465881380585
+    second: Glossy Teal Title Banner_11
+  - first:
+      213: -8575295086170056038
+    second: Glossy Teal Title Banner_12
+  - first:
+      213: -8022161229715911778
+    second: Glossy Teal Title Banner_13
+  - first:
+      213: 8237343021368200133
+    second: Glossy Teal Title Banner_14
+  - first:
+      213: -2048875047978010116
+    second: Glossy Teal Title Banner_15
+  - first:
+      213: -3852897389736095970
+    second: Glossy Teal Title Banner_16
+  - first:
+      213: 4752680408371539876
+    second: Glossy Teal Title Banner_17
+  - first:
+      213: -234933579420925392
+    second: Glossy Teal Title Banner_18
+  - first:
+      213: -3055907268389869395
+    second: Glossy Teal Title Banner_19
+  - first:
+      213: -1604411635627541580
+    second: Glossy Teal Title Banner_20
+  - first:
+      213: -2279228125703200134
+    second: Glossy Teal Title Banner_21
+  - first:
+      213: -363472693623926269
+    second: Glossy Teal Title Banner_22
+  - first:
+      213: -640097597261971200
+    second: Glossy Teal Title Banner_23
+  - first:
+      213: -471792049654416324
+    second: Glossy Teal Title Banner_24
+  - first:
+      213: -2699714472378572629
+    second: Glossy Teal Title Banner_25
+  - first:
+      213: 1148140146319701171
+    second: Glossy Teal Title Banner_26
+  - first:
+      213: 7185108388066138856
+    second: Glossy Teal Title Banner_27
+  - first:
+      213: 5964596936962828420
+    second: Glossy Teal Title Banner_28
+  - first:
+      213: 5815294586464874636
+    second: Glossy Teal Title Banner_29
+  - first:
+      213: 4388462910658574714
+    second: Glossy Teal Title Banner_30
+  - first:
+      213: 7726799361932410188
+    second: Glossy Teal Title Banner_31
+  - first:
+      213: -7665806167459112113
+    second: Glossy Teal Title Banner_32
+  - first:
+      213: -3981817255792950677
+    second: Glossy Teal Title Banner_33
+  - first:
+      213: 3837340799995511714
+    second: Glossy Teal Title Banner_34
+  - first:
+      213: 7614576958601241721
+    second: Glossy Teal Title Banner_35
+  - first:
+      213: 941199987629865996
+    second: Glossy Teal Title Banner_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_0
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 701
+        width: 55
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03ffd6f7b00638b0800000000000000
+      internalID: -5172946331867548915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_1
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 661
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288fb09d9b2f16630800000000000000
+      internalID: 3918680030813354114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_2
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 665
+        width: 75
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b5372e0a47bc850800000000000000
+      internalID: 6398335929952721673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_3
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 2099
+        height: 696
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff11590b3dc00a260800000000000000
+      internalID: 7106694315330834943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_4
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 675
+        width: 74
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0489301a1598b9de0800000000000000
+      internalID: -1325314681643755456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_5
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 683
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adeba860366aaac0800000000000000
+      internalID: -3843146973906735707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_6
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 681
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006cc6b4366301d20800000000000000
+      internalID: 3247155131429209600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_7
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 675
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36bf6e6e075bcf50800000000000000
+      internalID: 6902706573369390655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_8
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 662
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d7a66f3b998b110800000000000000
+      internalID: 1276939492571905365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_9
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 636
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7801c031ababc6eb0800000000000000
+      internalID: -4725196600672251769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_10
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 634
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186e9281cca041b70800000000000000
+      internalID: 8868725437894354561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_11
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 644
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6e8a1d5640a0410800000000000000
+      internalID: 1443971465881380585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_12
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 626
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a5ea09d8e6ef880800000000000000
+      internalID: -8575295086170056038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_13
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 628
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b4fd36dde8ba090800000000000000
+      internalID: -8022161229715911778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_14
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 624
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbc1b9a5dbe05270800000000000000
+      internalID: 8237343021368200133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_15
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 613
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9fb10dffee093e0800000000000000
+      internalID: -2048875047978010116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_16
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 626
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f00c0dc32c78ac0800000000000000
+      internalID: -3852897389736095970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_17
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 630
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afa1ff86a9e4f140800000000000000
+      internalID: 4752680408371539876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_18
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 626
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0320ecc77295dbcf0800000000000000
+      internalID: -234933579420925392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_19
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 602
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da86611c78c3795d0800000000000000
+      internalID: -3055907268389869395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_20
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 610
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbbae03e1cfbb9e0800000000000000
+      internalID: -1604411635627541580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_21
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 601
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72a165781e8e50e0800000000000000
+      internalID: -2279228125703200134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_22
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 610
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302ddfac28fa4faf0800000000000000
+      internalID: -363472693623926269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_23
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 592
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0018e9d60aaed17f0800000000000000
+      internalID: -640097597261971200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_24
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 585
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cbe7861abd379f0800000000000000
+      internalID: -471792049654416324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_25
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 226
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0e4e6bdffa88ad0800000000000000
+      internalID: -2699714472378572629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_26
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 154
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b430c541630fef00800000000000000
+      internalID: 1148140146319701171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_27
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 120
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea9c57b202a6b360800000000000000
+      internalID: 7185108388066138856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_28
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 87
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4886d08ff4186c250800000000000000
+      internalID: 5964596936962828420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_29
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 95
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80bd7a9d9314b050800000000000000
+      internalID: 5815294586464874636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_30
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 79
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79f7c324c3f6ec30800000000000000
+      internalID: 4388462910658574714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_31
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 81
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d32b2d41b1b3b60800000000000000
+      internalID: 7726799361932410188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_32
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 27
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bd997e7e59d9590800000000000000
+      internalID: -7665806167459112113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_33
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 49
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62c0fb6d4ebdb8c0800000000000000
+      internalID: -3981817255792950677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_34
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 15
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a388d16029f04530800000000000000
+      internalID: 3837340799995511714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_35
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 23
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9742d4c66696ca960800000000000000
+      internalID: 7614576958601241721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Teal Title Banner_36
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 17
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cb74de660df0d00800000000000000
+      internalID: 941199987629865996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glossy Teal Title Banner_0: -5172946331867548915
+      Glossy Teal Title Banner_1: 3918680030813354114
+      Glossy Teal Title Banner_10: 8868725437894354561
+      Glossy Teal Title Banner_11: 1443971465881380585
+      Glossy Teal Title Banner_12: -8575295086170056038
+      Glossy Teal Title Banner_13: -8022161229715911778
+      Glossy Teal Title Banner_14: 8237343021368200133
+      Glossy Teal Title Banner_15: -2048875047978010116
+      Glossy Teal Title Banner_16: -3852897389736095970
+      Glossy Teal Title Banner_17: 4752680408371539876
+      Glossy Teal Title Banner_18: -234933579420925392
+      Glossy Teal Title Banner_19: -3055907268389869395
+      Glossy Teal Title Banner_2: 6398335929952721673
+      Glossy Teal Title Banner_20: -1604411635627541580
+      Glossy Teal Title Banner_21: -2279228125703200134
+      Glossy Teal Title Banner_22: -363472693623926269
+      Glossy Teal Title Banner_23: -640097597261971200
+      Glossy Teal Title Banner_24: -471792049654416324
+      Glossy Teal Title Banner_25: -2699714472378572629
+      Glossy Teal Title Banner_26: 1148140146319701171
+      Glossy Teal Title Banner_27: 7185108388066138856
+      Glossy Teal Title Banner_28: 5964596936962828420
+      Glossy Teal Title Banner_29: 5815294586464874636
+      Glossy Teal Title Banner_3: 7106694315330834943
+      Glossy Teal Title Banner_30: 4388462910658574714
+      Glossy Teal Title Banner_31: 7726799361932410188
+      Glossy Teal Title Banner_32: -7665806167459112113
+      Glossy Teal Title Banner_33: -3981817255792950677
+      Glossy Teal Title Banner_34: 3837340799995511714
+      Glossy Teal Title Banner_35: 7614576958601241721
+      Glossy Teal Title Banner_36: 941199987629865996
+      Glossy Teal Title Banner_4: -1325314681643755456
+      Glossy Teal Title Banner_5: -3843146973906735707
+      Glossy Teal Title Banner_6: 3247155131429209600
+      Glossy Teal Title Banner_7: 6902706573369390655
+      Glossy Teal Title Banner_8: 1276939492571905365
+      Glossy Teal Title Banner_9: -4725196600672251769
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

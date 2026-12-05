@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a11c3d6e0e5f4b52a7e7d1b3c2a8f002, type: 3}
+  m_Name: ShopCatalog
+  m_EditorClassIdentifier: 
+  items:
+  - id: powerup.score_boost
+    displayName: Score Boost
+    category: 0
+    price: 50
+    description: Double score gains for one run.
+    icon: {fileID: 21300000, guid: b0327924497d0304ba24cd247ed5b19e, type: 3}
+    primaryColor: {r: 1, g: 1, b: 1, a: 1}
+    secondaryColor: {r: 1, g: 1, b: 1, a: 1}
+    worldColor: {r: 1, g: 1, b: 1, a: 1}
+    powerUp: {fileID: 11400000, guid: 8b1e6f4a2d9c4e7f91a0b3c5d6e7f801, type: 2}
+  - id: powerup.shield
+    displayName: Shield
+    category: 0
+    price: 75
+    description: Block one collision in the next run.
+    icon: {fileID: 21300000, guid: 5834681e0e6f7b44894ff148c91548f4, type: 3}
+    primaryColor: {r: 1, g: 1, b: 1, a: 1}
+    secondaryColor: {r: 1, g: 1, b: 1, a: 1}
+    worldColor: {r: 1, g: 1, b: 1, a: 1}
+    powerUp: {fileID: 11400000, guid: 8b1e6f4a2d9c4e7f91a0b3c5d6e7f802, type: 2}
+  - id: powerup.clear_threats
+    displayName: Clear Threats
+    category: 0
+    price: 100
+    description: Remove all currently spawned threats.
+    icon: {fileID: 21300000, guid: 9de9ad96283dcd146a4148d168f11b9c, type: 3}
+    primaryColor: {r: 1, g: 1, b: 1, a: 1}
+    secondaryColor: {r: 1, g: 1, b: 1, a: 1}
+    worldColor: {r: 1, g: 1, b: 1, a: 1}
+    powerUp: {fileID: 11400000, guid: 8b1e6f4a2d9c4e7f91a0b3c5d6e7f803, type: 2}
+  - id: ball.sunset
+    displayName: Sunset Ball
+    category: 1
+    price: 100
+    description: Warm sunset colors.
+    icon: {fileID: 21300000, guid: 1db97bfe8bfa9144faed69e7732f5f08, type: 3}
+    primaryColor: {r: 1, g: 0.32, b: 0.25, a: 1}
+    secondaryColor: {r: 1, g: 0.78, b: 0.22, a: 1}
+    worldColor: {r: 1, g: 1, b: 1, a: 1}
+    powerUp: {fileID: 0}
+  - id: ball.ocean
+    displayName: Ocean Ball
+    category: 1
+    price: 125
+    description: Cool ocean colors.
+    icon: {fileID: 21300000, guid: 1db97bfe8bfa9144faed69e7732f5f08, type: 3}
+    primaryColor: {r: 0.15, g: 0.75, b: 1, a: 1}
+    secondaryColor: {r: 0.2, g: 0.35, b: 1, a: 1}
+    worldColor: {r: 1, g: 1, b: 1, a: 1}
+    powerUp: {fileID: 0}
+  - id: theme.twilight
+    displayName: Twilight World
+    category: 2
+    price: 150
+    description: A deep blue ring and world.
+    icon: {fileID: 21300000, guid: 31a41e7310fbf664caabb9df48ec8070, type: 3}
+    primaryColor: {r: 0.45, g: 0.5, b: 1, a: 1}
+    secondaryColor: {r: 1, g: 1, b: 1, a: 1}
+    worldColor: {r: 0.06, g: 0.08, b: 0.2, a: 1}
+    powerUp: {fileID: 0}
+  - id: theme.mint
+    displayName: Mint World
+    category: 2
+    price: 175
+    description: A bright mint ring and world.
+    icon: {fileID: 21300000, guid: 31a41e7310fbf664caabb9df48ec8070, type: 3}
+    primaryColor: {r: 0.25, g: 1, b: 0.8, a: 1}
+    secondaryColor: {r: 1, g: 1, b: 1, a: 1}
+    worldColor: {r: 0.03, g: 0.16, b: 0.15, a: 1}
+    powerUp: {fileID: 0}

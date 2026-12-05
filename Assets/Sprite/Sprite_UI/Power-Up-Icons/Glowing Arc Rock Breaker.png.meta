@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 9de9ad96283dcd146a4148d168f11b9c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 200568785541208130
+    second: Glowing Arc Rock Breaker_0
+  - first:
+      213: 8160620895696397285
+    second: Glowing Arc Rock Breaker_1
+  - first:
+      213: 5505773478400819661
+    second: Glowing Arc Rock Breaker_2
+  - first:
+      213: 6161226108622973513
+    second: Glowing Arc Rock Breaker_3
+  - first:
+      213: -3006835561764109468
+    second: Glowing Arc Rock Breaker_4
+  - first:
+      213: 8844591494694667153
+    second: Glowing Arc Rock Breaker_5
+  - first:
+      213: -3424555635151072535
+    second: Glowing Arc Rock Breaker_6
+  - first:
+      213: -4361745593166644440
+    second: Glowing Arc Rock Breaker_7
+  - first:
+      213: -8636423058650341361
+    second: Glowing Arc Rock Breaker_8
+  - first:
+      213: -3683700525600829868
+    second: Glowing Arc Rock Breaker_9
+  - first:
+      213: 4354606084023741186
+    second: Glowing Arc Rock Breaker_10
+  - first:
+      213: 4568514009080736487
+    second: Glowing Arc Rock Breaker_11
+  - first:
+      213: 619058754384916121
+    second: Glowing Arc Rock Breaker_12
+  - first:
+      213: 1884897794888912413
+    second: Glowing Arc Rock Breaker_13
+  - first:
+      213: 6913402751592196839
+    second: Glowing Arc Rock Breaker_14
+  - first:
+      213: -1102750210106790338
+    second: Glowing Arc Rock Breaker_15
+  - first:
+      213: -7805792150754446862
+    second: Glowing Arc Rock Breaker_16
+  - first:
+      213: -427513156211125474
+    second: Glowing Arc Rock Breaker_17
+  - first:
+      213: 864723145237589534
+    second: Glowing Arc Rock Breaker_18
+  - first:
+      213: -3572402735816506987
+    second: Glowing Arc Rock Breaker_19
+  - first:
+      213: 8642247334293068511
+    second: Glowing Arc Rock Breaker_20
+  - first:
+      213: -8402915699802188404
+    second: Glowing Arc Rock Breaker_21
+  - first:
+      213: 7076224371512716195
+    second: Glowing Arc Rock Breaker_22
+  - first:
+      213: 4451784884808441987
+    second: Glowing Arc Rock Breaker_23
+  - first:
+      213: 2849035158422340236
+    second: Glowing Arc Rock Breaker_24
+  - first:
+      213: 3615476410566100501
+    second: Glowing Arc Rock Breaker_25
+  - first:
+      213: 9221578394687088700
+    second: Glowing Arc Rock Breaker_26
+  - first:
+      213: 1797730148836186744
+    second: Glowing Arc Rock Breaker_27
+  - first:
+      213: 3091704466322495961
+    second: Glowing Arc Rock Breaker_28
+  - first:
+      213: 7515418188877772853
+    second: Glowing Arc Rock Breaker_29
+  - first:
+      213: -8259768571670261970
+    second: Glowing Arc Rock Breaker_30
+  - first:
+      213: -8031908120734835492
+    second: Glowing Arc Rock Breaker_31
+  - first:
+      213: 1082177129415519611
+    second: Glowing Arc Rock Breaker_32
+  - first:
+      213: -9216484765972961434
+    second: Glowing Arc Rock Breaker_33
+  - first:
+      213: -1002453150271111246
+    second: Glowing Arc Rock Breaker_34
+  - first:
+      213: 74941813138405404
+    second: Glowing Arc Rock Breaker_35
+  - first:
+      213: 8740169460162600542
+    second: Glowing Arc Rock Breaker_36
+  - first:
+      213: -3085011711280300902
+    second: Glowing Arc Rock Breaker_37
+  - first:
+      213: 6048986888117876183
+    second: Glowing Arc Rock Breaker_38
+  - first:
+      213: 5146619349437570121
+    second: Glowing Arc Rock Breaker_39
+  - first:
+      213: 142686298442739900
+    second: Glowing Arc Rock Breaker_40
+  - first:
+      213: -4420431247211753033
+    second: Glowing Arc Rock Breaker_41
+  - first:
+      213: -5803000679603747835
+    second: Glowing Arc Rock Breaker_42
+  - first:
+      213: 8639511554214788840
+    second: Glowing Arc Rock Breaker_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_0
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1157
+        width: 70
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248173f6f3098c200800000000000000
+      internalID: 200568785541208130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1151
+        width: 51
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e32d92c779504170800000000000000
+      internalID: 8160620895696397285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_2
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 1175
+        width: 41
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc109d9cecf686c40800000000000000
+      internalID: 5505773478400819661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_3
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 1187
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94aa5519082118550800000000000000
+      internalID: 6161226108622973513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_4
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1160
+        width: 140
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463c90bccf29546d0800000000000000
+      internalID: -3006835561764109468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_5
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1156
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19387b09a1d4eba70800000000000000
+      internalID: 8844591494694667153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_6
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1179
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2124d3bc88970d0800000000000000
+      internalID: -3424555635151072535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_7
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 1156
+        width: 141
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b3da61e77f773c0800000000000000
+      internalID: -4361745593166644440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 21
+        width: 1161
+        height: 1139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0067236cf2452880800000000000000
+      internalID: -8636423058650341361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_9
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 1150
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e84a893edd0ecc0800000000000000
+      internalID: -3683700525600829868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_10
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1156
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b6df6692bae6c30800000000000000
+      internalID: 4354606084023741186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_11
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1154
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea27a6494f966f30800000000000000
+      internalID: 4568514009080736487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_12
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1156
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e653e38a6579800800000000000000
+      internalID: 619058754384916121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_13
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1122
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e454ece80882a10800000000000000
+      internalID: 1884897794888912413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_14
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1116
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea6cdd7c2751ff50800000000000000
+      internalID: 6913402751592196839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_15
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 1100
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ee89ac68e32b0f0800000000000000
+      internalID: -1102750210106790338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_16
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1020
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1bfbf45614ca390800000000000000
+      internalID: -7805792150754446862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_17
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 1004
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13da3bac0b211af0800000000000000
+      internalID: -427513156211125474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_18
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 982
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ee1fc7e1d100c00800000000000000
+      internalID: 864723145237589534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_19
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 899
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5910601a3a64c6ec0800000000000000
+      internalID: -3572402735816506987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 805
+        width: 100
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdada95792e6fe770800000000000000
+      internalID: 8642247334293068511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 741
+        width: 56
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85dcbb01b8d26b80800000000000000
+      internalID: -8402915699802188404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 658
+        width: 71
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab2afe039cc33260800000000000000
+      internalID: 7076224371512716195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_23
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 690
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380e57324cae7cd30800000000000000
+      internalID: 4451784884808441987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_24
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 674
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82cc5ab16ec98720800000000000000
+      internalID: 2849035158422340236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 465
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516c899c3a0cc2230800000000000000
+      internalID: 3615476410566100501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_26
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 433
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38adb321b0a9ff70800000000000000
+      internalID: 9221578394687088700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_27
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 467
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a146bab02d2f810800000000000000
+      internalID: 1797730148836186744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_28
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 457
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d914a1e4d0f7ea20800000000000000
+      internalID: 3091704466322495961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_29
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 346
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538b19e36012c4860800000000000000
+      internalID: 7515418188877772853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_30
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 136
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f88a60f386f5d80800000000000000
+      internalID: -8259768571670261970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_31
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 111
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc560b7e1ee88090800000000000000
+      internalID: -8031908120734835492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_32
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 94
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d2dd69d5aa40f00800000000000000
+      internalID: 1082177129415519611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_33
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667e166bfe7781080800000000000000
+      internalID: -9216484765972961434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_34
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 98
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf7e1acb229612f0800000000000000
+      internalID: -1002453150271111246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_35
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 65
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1830f69e2f3a0100800000000000000
+      internalID: 74941813138405404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_36
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 57
+        width: 43
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e95bd01d15b4970800000000000000
+      internalID: 8740169460162600542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_37
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 79
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cb7359136df25d0800000000000000
+      internalID: -3085011711280300902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_38
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 65
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5f24d968152f350800000000000000
+      internalID: 6048986888117876183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_39
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 29
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cd065c7077c6740800000000000000
+      internalID: 5146619349437570121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_40
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 59
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0bef4be6ceaf100800000000000000
+      internalID: 142686298442739900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_41
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 59
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b118eb733977a2c0800000000000000
+      internalID: -4420431247211753033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_42
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 65
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5044ed4a0a9977fa0800000000000000
+      internalID: -5803000679603747835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Arc Rock Breaker_43
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 48
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eefad50cf5b5e770800000000000000
+      internalID: 8639511554214788840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glowing Arc Rock Breaker_0: 200568785541208130
+      Glowing Arc Rock Breaker_1: 8160620895696397285
+      Glowing Arc Rock Breaker_10: 4354606084023741186
+      Glowing Arc Rock Breaker_11: 4568514009080736487
+      Glowing Arc Rock Breaker_12: 619058754384916121
+      Glowing Arc Rock Breaker_13: 1884897794888912413
+      Glowing Arc Rock Breaker_14: 6913402751592196839
+      Glowing Arc Rock Breaker_15: -1102750210106790338
+      Glowing Arc Rock Breaker_16: -7805792150754446862
+      Glowing Arc Rock Breaker_17: -427513156211125474
+      Glowing Arc Rock Breaker_18: 864723145237589534
+      Glowing Arc Rock Breaker_19: -3572402735816506987
+      Glowing Arc Rock Breaker_2: 5505773478400819661
+      Glowing Arc Rock Breaker_20: 8642247334293068511
+      Glowing Arc Rock Breaker_21: -8402915699802188404
+      Glowing Arc Rock Breaker_22: 7076224371512716195
+      Glowing Arc Rock Breaker_23: 4451784884808441987
+      Glowing Arc Rock Breaker_24: 2849035158422340236
+      Glowing Arc Rock Breaker_25: 3615476410566100501
+      Glowing Arc Rock Breaker_26: 9221578394687088700
+      Glowing Arc Rock Breaker_27: 1797730148836186744
+      Glowing Arc Rock Breaker_28: 3091704466322495961
+      Glowing Arc Rock Breaker_29: 7515418188877772853
+      Glowing Arc Rock Breaker_3: 6161226108622973513
+      Glowing Arc Rock Breaker_30: -8259768571670261970
+      Glowing Arc Rock Breaker_31: -8031908120734835492
+      Glowing Arc Rock Breaker_32: 1082177129415519611
+      Glowing Arc Rock Breaker_33: -9216484765972961434
+      Glowing Arc Rock Breaker_34: -1002453150271111246
+      Glowing Arc Rock Breaker_35: 74941813138405404
+      Glowing Arc Rock Breaker_36: 8740169460162600542
+      Glowing Arc Rock Breaker_37: -3085011711280300902
+      Glowing Arc Rock Breaker_38: 6048986888117876183
+      Glowing Arc Rock Breaker_39: 5146619349437570121
+      Glowing Arc Rock Breaker_4: -3006835561764109468
+      Glowing Arc Rock Breaker_40: 142686298442739900
+      Glowing Arc Rock Breaker_41: -4420431247211753033
+      Glowing Arc Rock Breaker_42: -5803000679603747835
+      Glowing Arc Rock Breaker_43: 8639511554214788840
+      Glowing Arc Rock Breaker_5: 8844591494694667153
+      Glowing Arc Rock Breaker_6: -3424555635151072535
+      Glowing Arc Rock Breaker_7: -4361745593166644440
+      Glowing Arc Rock Breaker_8: -8636423058650341361
+      Glowing Arc Rock Breaker_9: -3683700525600829868
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

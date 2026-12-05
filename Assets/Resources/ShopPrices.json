@@ -1,0 +1,12 @@
+{
+  "sectionOrder": [ "PowerUp", "BallSkin", "Theme" ],
+  "prices": [
+    { "id": "powerup.score_boost", "price": 50 },
+    { "id": "powerup.shield", "price": 75 },
+    { "id": "powerup.clear_threats", "price": 100 },
+    { "id": "ball.sunset", "price": 100 },
+    { "id": "ball.ocean", "price": 125 },
+    { "id": "theme.twilight", "price": 150 },
+    { "id": "theme.mint", "price": 175 }
+  ]
+}

@@ -1,0 +1,2951 @@
+fileFormatVersion: 2
+guid: 18d2c219cd067be459314bb461c5c3ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8804280144598876021
+    second: Neon Blue Hexagonal Badge Ribbon_0
+  - first:
+      213: -7442271223276032949
+    second: Neon Blue Hexagonal Badge Ribbon_1
+  - first:
+      213: -7197879466085558857
+    second: Neon Blue Hexagonal Badge Ribbon_2
+  - first:
+      213: -7434727864139387645
+    second: Neon Blue Hexagonal Badge Ribbon_3
+  - first:
+      213: -3640997567185452085
+    second: Neon Blue Hexagonal Badge Ribbon_4
+  - first:
+      213: 246046757438835168
+    second: Neon Blue Hexagonal Badge Ribbon_5
+  - first:
+      213: -830170553523753891
+    second: Neon Blue Hexagonal Badge Ribbon_6
+  - first:
+      213: 3153362374774830580
+    second: Neon Blue Hexagonal Badge Ribbon_7
+  - first:
+      213: -2998711377137030741
+    second: Neon Blue Hexagonal Badge Ribbon_8
+  - first:
+      213: -7428619390129221509
+    second: Neon Blue Hexagonal Badge Ribbon_9
+  - first:
+      213: -1386568708601628143
+    second: Neon Blue Hexagonal Badge Ribbon_10
+  - first:
+      213: -4619730008269044610
+    second: Neon Blue Hexagonal Badge Ribbon_11
+  - first:
+      213: -4101242906064135526
+    second: Neon Blue Hexagonal Badge Ribbon_12
+  - first:
+      213: -8488200457548284271
+    second: Neon Blue Hexagonal Badge Ribbon_13
+  - first:
+      213: -4003166430196922229
+    second: Neon Blue Hexagonal Badge Ribbon_14
+  - first:
+      213: -2657002400101573165
+    second: Neon Blue Hexagonal Badge Ribbon_15
+  - first:
+      213: 8023637959757475395
+    second: Neon Blue Hexagonal Badge Ribbon_16
+  - first:
+      213: -3376368346886619195
+    second: Neon Blue Hexagonal Badge Ribbon_17
+  - first:
+      213: 5361246740730626400
+    second: Neon Blue Hexagonal Badge Ribbon_18
+  - first:
+      213: -6382740180581364650
+    second: Neon Blue Hexagonal Badge Ribbon_19
+  - first:
+      213: 1406692111376163925
+    second: Neon Blue Hexagonal Badge Ribbon_20
+  - first:
+      213: -4988974888341753117
+    second: Neon Blue Hexagonal Badge Ribbon_21
+  - first:
+      213: 520932621812873991
+    second: Neon Blue Hexagonal Badge Ribbon_22
+  - first:
+      213: 2317622151840046808
+    second: Neon Blue Hexagonal Badge Ribbon_23
+  - first:
+      213: 2117390815465661892
+    second: Neon Blue Hexagonal Badge Ribbon_24
+  - first:
+      213: -8327567764384493040
+    second: Neon Blue Hexagonal Badge Ribbon_25
+  - first:
+      213: 5519503633578700487
+    second: Neon Blue Hexagonal Badge Ribbon_26
+  - first:
+      213: -7705176716880280526
+    second: Neon Blue Hexagonal Badge Ribbon_27
+  - first:
+      213: -7835058422517347958
+    second: Neon Blue Hexagonal Badge Ribbon_28
+  - first:
+      213: -7825428349776164432
+    second: Neon Blue Hexagonal Badge Ribbon_29
+  - first:
+      213: -8807846828935952108
+    second: Neon Blue Hexagonal Badge Ribbon_30
+  - first:
+      213: -5645728802999204699
+    second: Neon Blue Hexagonal Badge Ribbon_31
+  - first:
+      213: 984056277770045482
+    second: Neon Blue Hexagonal Badge Ribbon_32
+  - first:
+      213: -3322836151767625116
+    second: Neon Blue Hexagonal Badge Ribbon_33
+  - first:
+      213: 1611116847533197405
+    second: Neon Blue Hexagonal Badge Ribbon_34
+  - first:
+      213: 4444717442991521523
+    second: Neon Blue Hexagonal Badge Ribbon_35
+  - first:
+      213: 7278671188351122388
+    second: Neon Blue Hexagonal Badge Ribbon_36
+  - first:
+      213: 4203532750224887337
+    second: Neon Blue Hexagonal Badge Ribbon_37
+  - first:
+      213: -1884175872617407802
+    second: Neon Blue Hexagonal Badge Ribbon_38
+  - first:
+      213: 605763744443184978
+    second: Neon Blue Hexagonal Badge Ribbon_39
+  - first:
+      213: -4913715274387527697
+    second: Neon Blue Hexagonal Badge Ribbon_40
+  - first:
+      213: 5023775072947477498
+    second: Neon Blue Hexagonal Badge Ribbon_41
+  - first:
+      213: -8529209436838758440
+    second: Neon Blue Hexagonal Badge Ribbon_42
+  - first:
+      213: -3263258699839458803
+    second: Neon Blue Hexagonal Badge Ribbon_43
+  - first:
+      213: 7318190669345441005
+    second: Neon Blue Hexagonal Badge Ribbon_44
+  - first:
+      213: 8607080224425629492
+    second: Neon Blue Hexagonal Badge Ribbon_45
+  - first:
+      213: 476103351358189564
+    second: Neon Blue Hexagonal Badge Ribbon_46
+  - first:
+      213: 6343023422234190662
+    second: Neon Blue Hexagonal Badge Ribbon_47
+  - first:
+      213: -1431270264228442185
+    second: Neon Blue Hexagonal Badge Ribbon_48
+  - first:
+      213: 8608778440697788644
+    second: Neon Blue Hexagonal Badge Ribbon_49
+  - first:
+      213: 596151514254209313
+    second: Neon Blue Hexagonal Badge Ribbon_50
+  - first:
+      213: 3997474492085228619
+    second: Neon Blue Hexagonal Badge Ribbon_51
+  - first:
+      213: -2524736123301351223
+    second: Neon Blue Hexagonal Badge Ribbon_52
+  - first:
+      213: 4150954016174699514
+    second: Neon Blue Hexagonal Badge Ribbon_53
+  - first:
+      213: -1841970658372179115
+    second: Neon Blue Hexagonal Badge Ribbon_54
+  - first:
+      213: -895883158005524282
+    second: Neon Blue Hexagonal Badge Ribbon_55
+  - first:
+      213: 7573438138092244487
+    second: Neon Blue Hexagonal Badge Ribbon_56
+  - first:
+      213: -932639976366124986
+    second: Neon Blue Hexagonal Badge Ribbon_57
+  - first:
+      213: 1424194000789144205
+    second: Neon Blue Hexagonal Badge Ribbon_58
+  - first:
+      213: 2864625070952435259
+    second: Neon Blue Hexagonal Badge Ribbon_59
+  - first:
+      213: -4120633652828200254
+    second: Neon Blue Hexagonal Badge Ribbon_60
+  - first:
+      213: -9175761074925814248
+    second: Neon Blue Hexagonal Badge Ribbon_61
+  - first:
+      213: -8456534916884197843
+    second: Neon Blue Hexagonal Badge Ribbon_62
+  - first:
+      213: -3318591435799150417
+    second: Neon Blue Hexagonal Badge Ribbon_63
+  - first:
+      213: 6060530568153498841
+    second: Neon Blue Hexagonal Badge Ribbon_64
+  - first:
+      213: 3917748535544418618
+    second: Neon Blue Hexagonal Badge Ribbon_65
+  - first:
+      213: 5988326453751242006
+    second: Neon Blue Hexagonal Badge Ribbon_66
+  - first:
+      213: 4123172011153286675
+    second: Neon Blue Hexagonal Badge Ribbon_67
+  - first:
+      213: -2979983853581079673
+    second: Neon Blue Hexagonal Badge Ribbon_68
+  - first:
+      213: -761917834770888195
+    second: Neon Blue Hexagonal Badge Ribbon_69
+  - first:
+      213: -6211496970037862055
+    second: Neon Blue Hexagonal Badge Ribbon_70
+  - first:
+      213: -4579359698443205001
+    second: Neon Blue Hexagonal Badge Ribbon_71
+  - first:
+      213: -7564518461937946198
+    second: Neon Blue Hexagonal Badge Ribbon_72
+  - first:
+      213: 5130479670131486520
+    second: Neon Blue Hexagonal Badge Ribbon_73
+  - first:
+      213: -6774676345051925204
+    second: Neon Blue Hexagonal Badge Ribbon_74
+  - first:
+      213: 6660136074213511145
+    second: Neon Blue Hexagonal Badge Ribbon_75
+  - first:
+      213: -6639566567265434032
+    second: Neon Blue Hexagonal Badge Ribbon_76
+  - first:
+      213: -1021619243701458748
+    second: Neon Blue Hexagonal Badge Ribbon_77
+  - first:
+      213: 5340507991873581307
+    second: Neon Blue Hexagonal Badge Ribbon_78
+  - first:
+      213: 3852176501590363486
+    second: Neon Blue Hexagonal Badge Ribbon_79
+  - first:
+      213: -8505088261956966300
+    second: Neon Blue Hexagonal Badge Ribbon_80
+  - first:
+      213: 7395922064678919460
+    second: Neon Blue Hexagonal Badge Ribbon_81
+  - first:
+      213: 2769685704312832657
+    second: Neon Blue Hexagonal Badge Ribbon_82
+  - first:
+      213: -7939749045874321185
+    second: Neon Blue Hexagonal Badge Ribbon_83
+  - first:
+      213: 502452954155612649
+    second: Neon Blue Hexagonal Badge Ribbon_84
+  - first:
+      213: -117080574227853545
+    second: Neon Blue Hexagonal Badge Ribbon_85
+  - first:
+      213: -4645690113483943910
+    second: Neon Blue Hexagonal Badge Ribbon_86
+  - first:
+      213: -3816531883783786003
+    second: Neon Blue Hexagonal Badge Ribbon_87
+  - first:
+      213: -8380799644351420697
+    second: Neon Blue Hexagonal Badge Ribbon_88
+  - first:
+      213: -5837364013456219002
+    second: Neon Blue Hexagonal Badge Ribbon_89
+  - first:
+      213: -921028979724749240
+    second: Neon Blue Hexagonal Badge Ribbon_90
+  - first:
+      213: -7827928002184035861
+    second: Neon Blue Hexagonal Badge Ribbon_91
+  - first:
+      213: 5489433552722191925
+    second: Neon Blue Hexagonal Badge Ribbon_92
+  - first:
+      213: 5453633843266036996
+    second: Neon Blue Hexagonal Badge Ribbon_93
+  - first:
+      213: -5851641819663747108
+    second: Neon Blue Hexagonal Badge Ribbon_94
+  - first:
+      213: -8882211543520639438
+    second: Neon Blue Hexagonal Badge Ribbon_95
+  - first:
+      213: 2806895222239008747
+    second: Neon Blue Hexagonal Badge Ribbon_96
+  - first:
+      213: 4866923998492301073
+    second: Neon Blue Hexagonal Badge Ribbon_97
+  - first:
+      213: -2223433863624071917
+    second: Neon Blue Hexagonal Badge Ribbon_98
+  - first:
+      213: -9184827485582783494
+    second: Neon Blue Hexagonal Badge Ribbon_99
+  - first:
+      213: -943434284762017404
+    second: Neon Blue Hexagonal Badge Ribbon_100
+  - first:
+      213: -3572178376248285734
+    second: Neon Blue Hexagonal Badge Ribbon_101
+  - first:
+      213: -2684137194798999839
+    second: Neon Blue Hexagonal Badge Ribbon_102
+  - first:
+      213: 4900409420346625461
+    second: Neon Blue Hexagonal Badge Ribbon_103
+  - first:
+      213: -1480261639984839012
+    second: Neon Blue Hexagonal Badge Ribbon_104
+  - first:
+      213: 3649270415307265916
+    second: Neon Blue Hexagonal Badge Ribbon_105
+  - first:
+      213: -7251826618538975074
+    second: Neon Blue Hexagonal Badge Ribbon_106
+  - first:
+      213: 8807605118056507112
+    second: Neon Blue Hexagonal Badge Ribbon_107
+  - first:
+      213: 6984099825715402771
+    second: Neon Blue Hexagonal Badge Ribbon_108
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2163
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80c8260bd9e0d580800000000000000
+      internalID: -8804280144598876021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_1
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 698
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c2586d0cdb7b890800000000000000
+      internalID: -7442271223276032949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_2
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 713
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b554e7f2cefb1c90800000000000000
+      internalID: -7197879466085558857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_3
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 717
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30de540066a82d890800000000000000
+      internalID: -7434727864139387645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_4
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 715
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc389d3e004987dc0800000000000000
+      internalID: -3640997567185452085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_5
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 708
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e94747e8322a6300800000000000000
+      internalID: 246046757438835168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_6
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 695
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c2a3ea744aa74f0800000000000000
+      internalID: -830170553523753891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_7
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 691
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f539846f5ef2cb20800000000000000
+      internalID: 3153362374774830580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_8
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 689
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba923dde3ef6266d0800000000000000
+      internalID: -2998711377137030741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_9
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 697
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70d4cfe50e38e890800000000000000
+      internalID: -7428619390129221509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_10
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 692
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ab02b1b1be1cce0800000000000000
+      internalID: -1386568708601628143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_11
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 693
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7449eaa80c63efb0800000000000000
+      internalID: -4619730008269044610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_12
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 693
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ad4766e457517c0800000000000000
+      internalID: -4101242906064135526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_13
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 695
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19eb68108aad33a80800000000000000
+      internalID: -8488200457548284271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 610
+        width: 71
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8808576755e178c0800000000000000
+      internalID: -4003166430196922229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_15
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 683
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddd59ef46e602bd0800000000000000
+      internalID: -2657002400101573165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_16
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 667
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e2fad9630b95f60800000000000000
+      internalID: 8023637959757475395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_17
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 675
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf33f490eab421d0800000000000000
+      internalID: -3376368346886619195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_18
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 675
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061487e6189f66a40800000000000000
+      internalID: 5361246740730626400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_19
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 655
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cc5da7f93fb67a0800000000000000
+      internalID: -6382740180581364650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_20
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 681
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554abe6b503958310800000000000000
+      internalID: 1406692111376163925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_21
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 677
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2bb0395c993cab0800000000000000
+      internalID: -4988974888341753117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_22
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 677
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bb113a579ba3700800000000000000
+      internalID: 520932621812873991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_23
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 675
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de900c5119d92020800000000000000
+      internalID: 2317622151840046808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_24
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 677
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5618e6abb726d10800000000000000
+      internalID: 2117390815465661892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_25
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 645
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0125ed85d398e6c80800000000000000
+      internalID: -8327567764384493040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_26
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 655
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ceafe7af47399c40800000000000000
+      internalID: 5519503633578700487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_27
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 653
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2348dba8996b11590800000000000000
+      internalID: -7705176716880280526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_28
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 663
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89cb6b60e7444390800000000000000
+      internalID: -7835058422517347958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_29
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 663
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b90254706e766390800000000000000
+      internalID: -7825428349776164432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_30
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 659
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419c83d99fd34c580800000000000000
+      internalID: -8807846828935952108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_31
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 669
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a48a07e09756a1b0800000000000000
+      internalID: -5645728802999204699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_32
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 661
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a280a7b88f118ad00800000000000000
+      internalID: 984056277770045482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_33
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 669
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4629017002ae2e1d0800000000000000
+      internalID: -3322836151767625116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_34
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 641
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d580ddc9c36db5610800000000000000
+      internalID: 1611116847533197405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_35
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 658
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fefd7c17fecead30800000000000000
+      internalID: 4444717442991521523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_36
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 653
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbf98ab1e8030560800000000000000
+      internalID: 7278671188351122388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_37
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 659
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e00ead3c2f55a30800000000000000
+      internalID: 4203532750224887337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_38
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 659
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca1742d6001ad5e0800000000000000
+      internalID: -1884175872617407802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_39
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 644
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257b8558aea186800800000000000000
+      internalID: 605763744443184978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_40
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 646
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe768beedf9fecbb0800000000000000
+      internalID: -4913715274387527697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_41
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 657
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb1f7ecfc808b540800000000000000
+      internalID: 5023775072947477498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_42
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 651
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7f056f43922a980800000000000000
+      internalID: -8529209436838758440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_43
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 648
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02bdd1808396b2d0800000000000000
+      internalID: -3263258699839458803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_44
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 642
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4c9ece3af6f8560800000000000000
+      internalID: 7318190669345441005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_45
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 642
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437dd22acdd727770800000000000000
+      internalID: 8607080224425629492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 564
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffe31eb9757b9600800000000000000
+      internalID: 476103351358189564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_47
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 355
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643604c1232f60850800000000000000
+      internalID: 6343023422234190662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_48
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 337
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf8513274b132ce0800000000000000
+      internalID: -1431270264228442185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_49
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 285
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e835db6166887770800000000000000
+      internalID: 8608778440697788644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_50
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 244
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121fe67c4a4f54800800000000000000
+      internalID: 596151514254209313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_51
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 227
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44dc6bfed1e97730800000000000000
+      internalID: 3997474492085228619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_52
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 190
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0b60b5fd556fcd0800000000000000
+      internalID: -2524736123301351223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_53
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 180
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3f21d5fa62b9930800000000000000
+      internalID: 4150954016174699514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_54
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ba80502710076e0800000000000000
+      internalID: -1841970658372179115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_55
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 159
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c853dea30f2193f0800000000000000
+      internalID: -895883158005524282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_56
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 71
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e426d5cd14a1960800000000000000
+      internalID: 7573438138092244487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_57
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6405e5102e89e03f0800000000000000
+      internalID: -932639976366124986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_58
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 69
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d828744e5e0c3c310800000000000000
+      internalID: 1424194000789144205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_59
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 73
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e4cc8135131c720800000000000000
+      internalID: 2864625070952435259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_60
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 59
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2a7a9568190d6c0800000000000000
+      internalID: -4120633652828200254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_61
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 79
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81eb039eae529a080800000000000000
+      internalID: -9175761074925814248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_62
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 34
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e0e683c4a54aa80800000000000000
+      internalID: -8456534916884197843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_63
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 61
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0c98afbaef1f1d0800000000000000
+      internalID: -3318591435799150417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_64
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 79
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d48f2111745b1450800000000000000
+      internalID: 6060530568153498841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_65
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 49
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a319e643983ae5630800000000000000
+      internalID: 3917748535544418618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_66
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 54
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ddae2ae2fca1350800000000000000
+      internalID: 5988326453751242006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_67
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 75
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316ef904913783930800000000000000
+      internalID: 4123172011153286675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_68
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 71
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b66ea4978f4a6d0800000000000000
+      internalID: -2979983853581079673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_69
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 47
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9427e14cf1d65f0800000000000000
+      internalID: -761917834770888195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_70
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 53
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9516a796a645cc9a0800000000000000
+      internalID: -6211496970037862055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_71
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 45
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7768d83ed98d270c0800000000000000
+      internalID: -4579359698443205001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_72
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 49
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1fd43998e650790800000000000000
+      internalID: -7564518461937946198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_73
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 49
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fec89d310233740800000000000000
+      internalID: 5130479670131486520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_74
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 31
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2530f802c38bf1a0800000000000000
+      internalID: -6774676345051925204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_75
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 57
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efc24bf87e8d6c50800000000000000
+      internalID: 6660136074213511145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_76
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 61
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056859f82658bd3a0800000000000000
+      internalID: -6639566567265434032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_77
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 38
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8a87be5ba72d1f0800000000000000
+      internalID: -1021619243701458748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_78
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 49
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf072cf29bb4d1a40800000000000000
+      internalID: 5340507991873581307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_79
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 49
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d86655e1ea57530800000000000000
+      internalID: 3852176501590363486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_80
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 39
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468e5b2a94bd7f980800000000000000
+      internalID: -8505088261956966300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_81
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 51
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d19abbee793a660800000000000000
+      internalID: 7395922064678919460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_82
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 47
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1924b014976ef6620800000000000000
+      internalID: 2769685704312832657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_83
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 43
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd81ae23f4850d190800000000000000
+      internalID: -7939749045874321185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_84
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 39
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e97ac8bc4219f600800000000000000
+      internalID: 502452954155612649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_85
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 34
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fcc0b86db006ef0800000000000000
+      internalID: -117080574227853545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_86
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10de39a471378fb0800000000000000
+      internalID: -4645690113483943910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_87
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 29
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de17d19f874f80bc0800000000000000
+      internalID: -3816531883783786003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_88
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 7
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6a6b8702b61bb80800000000000000
+      internalID: -8380799644351420697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_89
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 21
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6842b418b548dfea0800000000000000
+      internalID: -5837364013456219002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_90
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 17
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8467aa3d509d733f0800000000000000
+      internalID: -921028979724749240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_91
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 39
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1cc76c4fc9d5390800000000000000
+      internalID: -7827928002184035861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_92
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 31
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536ed106bb26e2c40800000000000000
+      internalID: 5489433552722191925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_93
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 31
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405abeaf5133fab40800000000000000
+      internalID: 5453633843266036996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_94
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 20
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd73f12b4cacacea0800000000000000
+      internalID: -5851641819663747108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_95
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 42
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236049049ab0cb480800000000000000
+      internalID: -8882211543520639438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_96
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 31
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be71c43455814f620800000000000000
+      internalID: 2806895222239008747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_97
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 33
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11715fe2799ca8340800000000000000
+      internalID: 4866923998492301073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_98
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 23
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315ec196ea6c421e0800000000000000
+      internalID: -2223433863624071917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_99
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 21
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb089ea010f88080800000000000000
+      internalID: -9184827485582783494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_100
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 15
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481d5db348f38e2f0800000000000000
+      internalID: -943434284762017404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_101
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 21
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5a36961b21d6ec0800000000000000
+      internalID: -3572178376248285734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_102
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 17
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e69797417700cad0800000000000000
+      internalID: -2684137194798999839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_103
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 19
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd0db18760c10440800000000000000
+      internalID: 4900409420346625461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_104
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 17
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96011691ed057be0800000000000000
+      internalID: -1480261639984839012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_105
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 17
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c775bb9ab10d4a230800000000000000
+      internalID: 3649270415307265916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_106
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90234dbc165c5b90800000000000000
+      internalID: -7251826618538975074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_107
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 17
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6abafa036ea3a70800000000000000
+      internalID: 8807605118056507112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Blue Hexagonal Badge Ribbon_108
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 17
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31852a3c9c18ce060800000000000000
+      internalID: 6984099825715402771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon Blue Hexagonal Badge Ribbon_0: -8804280144598876021
+      Neon Blue Hexagonal Badge Ribbon_1: -7442271223276032949
+      Neon Blue Hexagonal Badge Ribbon_10: -1386568708601628143
+      Neon Blue Hexagonal Badge Ribbon_100: -943434284762017404
+      Neon Blue Hexagonal Badge Ribbon_101: -3572178376248285734
+      Neon Blue Hexagonal Badge Ribbon_102: -2684137194798999839
+      Neon Blue Hexagonal Badge Ribbon_103: 4900409420346625461
+      Neon Blue Hexagonal Badge Ribbon_104: -1480261639984839012
+      Neon Blue Hexagonal Badge Ribbon_105: 3649270415307265916
+      Neon Blue Hexagonal Badge Ribbon_106: -7251826618538975074
+      Neon Blue Hexagonal Badge Ribbon_107: 8807605118056507112
+      Neon Blue Hexagonal Badge Ribbon_108: 6984099825715402771
+      Neon Blue Hexagonal Badge Ribbon_11: -4619730008269044610
+      Neon Blue Hexagonal Badge Ribbon_12: -4101242906064135526
+      Neon Blue Hexagonal Badge Ribbon_13: -8488200457548284271
+      Neon Blue Hexagonal Badge Ribbon_14: -4003166430196922229
+      Neon Blue Hexagonal Badge Ribbon_15: -2657002400101573165
+      Neon Blue Hexagonal Badge Ribbon_16: 8023637959757475395
+      Neon Blue Hexagonal Badge Ribbon_17: -3376368346886619195
+      Neon Blue Hexagonal Badge Ribbon_18: 5361246740730626400
+      Neon Blue Hexagonal Badge Ribbon_19: -6382740180581364650
+      Neon Blue Hexagonal Badge Ribbon_2: -7197879466085558857
+      Neon Blue Hexagonal Badge Ribbon_20: 1406692111376163925
+      Neon Blue Hexagonal Badge Ribbon_21: -4988974888341753117
+      Neon Blue Hexagonal Badge Ribbon_22: 520932621812873991
+      Neon Blue Hexagonal Badge Ribbon_23: 2317622151840046808
+      Neon Blue Hexagonal Badge Ribbon_24: 2117390815465661892
+      Neon Blue Hexagonal Badge Ribbon_25: -8327567764384493040
+      Neon Blue Hexagonal Badge Ribbon_26: 5519503633578700487
+      Neon Blue Hexagonal Badge Ribbon_27: -7705176716880280526
+      Neon Blue Hexagonal Badge Ribbon_28: -7835058422517347958
+      Neon Blue Hexagonal Badge Ribbon_29: -7825428349776164432
+      Neon Blue Hexagonal Badge Ribbon_3: -7434727864139387645
+      Neon Blue Hexagonal Badge Ribbon_30: -8807846828935952108
+      Neon Blue Hexagonal Badge Ribbon_31: -5645728802999204699
+      Neon Blue Hexagonal Badge Ribbon_32: 984056277770045482
+      Neon Blue Hexagonal Badge Ribbon_33: -3322836151767625116
+      Neon Blue Hexagonal Badge Ribbon_34: 1611116847533197405
+      Neon Blue Hexagonal Badge Ribbon_35: 4444717442991521523
+      Neon Blue Hexagonal Badge Ribbon_36: 7278671188351122388
+      Neon Blue Hexagonal Badge Ribbon_37: 4203532750224887337
+      Neon Blue Hexagonal Badge Ribbon_38: -1884175872617407802
+      Neon Blue Hexagonal Badge Ribbon_39: 605763744443184978
+      Neon Blue Hexagonal Badge Ribbon_4: -3640997567185452085
+      Neon Blue Hexagonal Badge Ribbon_40: -4913715274387527697
+      Neon Blue Hexagonal Badge Ribbon_41: 5023775072947477498
+      Neon Blue Hexagonal Badge Ribbon_42: -8529209436838758440
+      Neon Blue Hexagonal Badge Ribbon_43: -3263258699839458803
+      Neon Blue Hexagonal Badge Ribbon_44: 7318190669345441005
+      Neon Blue Hexagonal Badge Ribbon_45: 8607080224425629492
+      Neon Blue Hexagonal Badge Ribbon_46: 476103351358189564
+      Neon Blue Hexagonal Badge Ribbon_47: 6343023422234190662
+      Neon Blue Hexagonal Badge Ribbon_48: -1431270264228442185
+      Neon Blue Hexagonal Badge Ribbon_49: 8608778440697788644
+      Neon Blue Hexagonal Badge Ribbon_5: 246046757438835168
+      Neon Blue Hexagonal Badge Ribbon_50: 596151514254209313
+      Neon Blue Hexagonal Badge Ribbon_51: 3997474492085228619
+      Neon Blue Hexagonal Badge Ribbon_52: -2524736123301351223
+      Neon Blue Hexagonal Badge Ribbon_53: 4150954016174699514
+      Neon Blue Hexagonal Badge Ribbon_54: -1841970658372179115
+      Neon Blue Hexagonal Badge Ribbon_55: -895883158005524282
+      Neon Blue Hexagonal Badge Ribbon_56: 7573438138092244487
+      Neon Blue Hexagonal Badge Ribbon_57: -932639976366124986
+      Neon Blue Hexagonal Badge Ribbon_58: 1424194000789144205
+      Neon Blue Hexagonal Badge Ribbon_59: 2864625070952435259
+      Neon Blue Hexagonal Badge Ribbon_6: -830170553523753891
+      Neon Blue Hexagonal Badge Ribbon_60: -4120633652828200254
+      Neon Blue Hexagonal Badge Ribbon_61: -9175761074925814248
+      Neon Blue Hexagonal Badge Ribbon_62: -8456534916884197843
+      Neon Blue Hexagonal Badge Ribbon_63: -3318591435799150417
+      Neon Blue Hexagonal Badge Ribbon_64: 6060530568153498841
+      Neon Blue Hexagonal Badge Ribbon_65: 3917748535544418618
+      Neon Blue Hexagonal Badge Ribbon_66: 5988326453751242006
+      Neon Blue Hexagonal Badge Ribbon_67: 4123172011153286675
+      Neon Blue Hexagonal Badge Ribbon_68: -2979983853581079673
+      Neon Blue Hexagonal Badge Ribbon_69: -761917834770888195
+      Neon Blue Hexagonal Badge Ribbon_7: 3153362374774830580
+      Neon Blue Hexagonal Badge Ribbon_70: -6211496970037862055
+      Neon Blue Hexagonal Badge Ribbon_71: -4579359698443205001
+      Neon Blue Hexagonal Badge Ribbon_72: -7564518461937946198
+      Neon Blue Hexagonal Badge Ribbon_73: 5130479670131486520
+      Neon Blue Hexagonal Badge Ribbon_74: -6774676345051925204
+      Neon Blue Hexagonal Badge Ribbon_75: 6660136074213511145
+      Neon Blue Hexagonal Badge Ribbon_76: -6639566567265434032
+      Neon Blue Hexagonal Badge Ribbon_77: -1021619243701458748
+      Neon Blue Hexagonal Badge Ribbon_78: 5340507991873581307
+      Neon Blue Hexagonal Badge Ribbon_79: 3852176501590363486
+      Neon Blue Hexagonal Badge Ribbon_8: -2998711377137030741
+      Neon Blue Hexagonal Badge Ribbon_80: -8505088261956966300
+      Neon Blue Hexagonal Badge Ribbon_81: 7395922064678919460
+      Neon Blue Hexagonal Badge Ribbon_82: 2769685704312832657
+      Neon Blue Hexagonal Badge Ribbon_83: -7939749045874321185
+      Neon Blue Hexagonal Badge Ribbon_84: 502452954155612649
+      Neon Blue Hexagonal Badge Ribbon_85: -117080574227853545
+      Neon Blue Hexagonal Badge Ribbon_86: -4645690113483943910
+      Neon Blue Hexagonal Badge Ribbon_87: -3816531883783786003
+      Neon Blue Hexagonal Badge Ribbon_88: -8380799644351420697
+      Neon Blue Hexagonal Badge Ribbon_89: -5837364013456219002
+      Neon Blue Hexagonal Badge Ribbon_9: -7428619390129221509
+      Neon Blue Hexagonal Badge Ribbon_90: -921028979724749240
+      Neon Blue Hexagonal Badge Ribbon_91: -7827928002184035861
+      Neon Blue Hexagonal Badge Ribbon_92: 5489433552722191925
+      Neon Blue Hexagonal Badge Ribbon_93: 5453633843266036996
+      Neon Blue Hexagonal Badge Ribbon_94: -5851641819663747108
+      Neon Blue Hexagonal Badge Ribbon_95: -8882211543520639438
+      Neon Blue Hexagonal Badge Ribbon_96: 2806895222239008747
+      Neon Blue Hexagonal Badge Ribbon_97: 4866923998492301073
+      Neon Blue Hexagonal Badge Ribbon_98: -2223433863624071917
+      Neon Blue Hexagonal Badge Ribbon_99: -9184827485582783494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

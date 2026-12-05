@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: 07ef8dbe45937a14c8fd0fb90e83bd92
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5821152999258078552
+    second: Glowing Teal Rounded Panel_0
+  - first:
+      213: 6633861951680923504
+    second: Glowing Teal Rounded Panel_1
+  - first:
+      213: -5501346709922909416
+    second: Glowing Teal Rounded Panel_2
+  - first:
+      213: 810465336059510711
+    second: Glowing Teal Rounded Panel_3
+  - first:
+      213: 1230727647302008181
+    second: Glowing Teal Rounded Panel_4
+  - first:
+      213: -9202449596096244660
+    second: Glowing Teal Rounded Panel_5
+  - first:
+      213: -8561905327792640959
+    second: Glowing Teal Rounded Panel_6
+  - first:
+      213: 1294349570317012117
+    second: Glowing Teal Rounded Panel_7
+  - first:
+      213: -4659902044823594997
+    second: Glowing Teal Rounded Panel_8
+  - first:
+      213: -1690095376602681507
+    second: Glowing Teal Rounded Panel_9
+  - first:
+      213: -6142206258948932512
+    second: Glowing Teal Rounded Panel_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 2133
+        height: 704
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2c500603c173fa0800000000000000
+      internalID: -5821152999258078552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_1
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 677
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077cbee1c46301c50800000000000000
+      internalID: 6633861951680923504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_2
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 673
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813f7c0905a47a3b0800000000000000
+      internalID: -5501346709922909416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_3
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 679
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf389adde95f3b00800000000000000
+      internalID: 810465336059510711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_4
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 665
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d30b8464c641110800000000000000
+      internalID: 1230727647302008181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_5
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 664
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c441f3959d45a4080800000000000000
+      internalID: -9202449596096244660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_6
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 661
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c2560a7700e2980800000000000000
+      internalID: -8561905327792640959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_7
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ccce1931476f110800000000000000
+      internalID: 1294349570317012117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_8
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 65
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b085c2a87c3b45fb0800000000000000
+      internalID: -4659902044823594997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_9
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 49
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f2111a5339b88e0800000000000000
+      internalID: -1690095376602681507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Teal Rounded Panel_10
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 51
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cfa2643ff72caa0800000000000000
+      internalID: -6142206258948932512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glowing Teal Rounded Panel_0: -5821152999258078552
+      Glowing Teal Rounded Panel_1: 6633861951680923504
+      Glowing Teal Rounded Panel_10: -6142206258948932512
+      Glowing Teal Rounded Panel_2: -5501346709922909416
+      Glowing Teal Rounded Panel_3: 810465336059510711
+      Glowing Teal Rounded Panel_4: 1230727647302008181
+      Glowing Teal Rounded Panel_5: -9202449596096244660
+      Glowing Teal Rounded Panel_6: -8561905327792640959
+      Glowing Teal Rounded Panel_7: 1294349570317012117
+      Glowing Teal Rounded Panel_8: -4659902044823594997
+      Glowing Teal Rounded Panel_9: -1690095376602681507
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
