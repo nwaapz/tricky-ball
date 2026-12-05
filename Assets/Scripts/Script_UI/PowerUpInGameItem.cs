@@ -9,6 +9,7 @@ namespace UI
     public sealed class PowerUpInGameItem : MonoBehaviour
     {
         [SerializeField] private Image icon;
+        [SerializeField] private Image fillImage;
         [SerializeField] private TextMeshProUGUI countText;
         [SerializeField] private Button button;
 
@@ -24,6 +25,9 @@ namespace UI
             }
 
             _itemId = item.id;
+            if (fillImage != null)
+                fillImage.fillAmount = 0f;
+
             if (icon != null && item.icon != null)
                 icon.sprite = item.icon;
 
@@ -56,7 +60,24 @@ namespace UI
         private IEnumerator WaitForTimedEffect(float duration)
         {
             button.interactable = false;
-            yield return new WaitForSeconds(duration);
+
+            if (fillImage != null)
+                fillImage.fillAmount = 1f;
+
+            float elapsed = 0f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.deltaTime;
+
+                if (fillImage != null)
+                    fillImage.fillAmount = 1f - Mathf.Clamp01(elapsed / duration);
+
+                yield return null;
+            }
+
+            if (fillImage != null)
+                fillImage.fillAmount = 0f;
+
             _timedEffectRoutine = null;
 
             if (gameObject.activeInHierarchy && button != null)
