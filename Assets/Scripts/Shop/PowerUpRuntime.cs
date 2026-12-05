@@ -25,6 +25,8 @@ namespace Shop
             }
         }
 
+        public bool HasShield => _shieldCharges > 0;
+
         public void AddScoreMultiplier(int multiplier, float durationSeconds)
         {
             if (multiplier > 1 && durationSeconds > 0f)

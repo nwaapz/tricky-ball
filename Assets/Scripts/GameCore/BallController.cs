@@ -14,6 +14,7 @@ namespace GameCore
         [SerializeField] private NullEvent OnGameEnded;
         [SerializeField] private NullEvent OnStartMoving;
         [SerializeField] private ParticleSystem dieParticle;
+        [SerializeField] private GameObject shieldVisual;
 
         [SerializeField] private Transform center;
         [SerializeField] private float outsideRadius = 2f;
@@ -52,6 +53,7 @@ namespace GameCore
             _firstLocalScale = transform.localScale;
             radius = outsideRadius* transform.parent.localScale.x;
             ShopAppearanceService.ApplyBallSkin(_spriteRenderer);
+            SetShieldVisual(false);
         }
 
         private void OnEnable()
@@ -84,6 +86,7 @@ namespace GameCore
 
             _powerUpContext?.Tick(Time.deltaTime);
             scoreMultiplier = _powerUpContext != null ? _powerUpContext.ScoreMultiplier : 1;
+            SetShieldVisual(_powerUpContext != null && _powerUpContext.HasShield);
 
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             if (Input.GetKeyDown(KeyCode.Alpha1))
@@ -125,6 +128,7 @@ namespace GameCore
             {
                 if (_powerUpContext != null && _powerUpContext.TryConsumeShield())
                 {
+                    SetShieldVisual(false);
                     return;
                 }
 
@@ -175,7 +179,14 @@ namespace GameCore
                 scoreMultiplier = 1;
                 PowerUpRuntimeService.EndRun();
                 _powerUpContext = null;
+                SetShieldVisual(false);
             });
+        }
+
+        private void SetShieldVisual(bool active)
+        {
+            if (shieldVisual != null && shieldVisual.activeSelf != active)
+                shieldVisual.SetActive(active);
         }
     }
     
