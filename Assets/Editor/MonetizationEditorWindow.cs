@@ -8,10 +8,10 @@ public class MonetizationEditorWindow : EditorWindow
     private MonetizationConfig config;
     private Vector2 scrollPosition;
 
-    [MenuItem("Tools/Monetization Settings")]
+    [MenuItem("Tools/Score Settings")]
     public static void ShowWindow()
     {
-        GetWindow<MonetizationEditorWindow>("Monetization");
+        GetWindow<MonetizationEditorWindow>("Score Settings");
     }
 
     private void OnEnable()
@@ -27,7 +27,7 @@ public class MonetizationEditorWindow : EditorWindow
             return;
         }
 
-        EditorGUILayout.LabelField("Monetization A/B Configuration", EditorStyles.boldLabel);
+        EditorGUILayout.LabelField("Score A/B Configuration", EditorStyles.boldLabel);
         EditorGUILayout.HelpBox("Runtime uses the active variant when a run ends by obstacle death.", MessageType.Info);
 
         string[] ids = new string[config.variants.Count];
